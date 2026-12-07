@@ -121,10 +121,10 @@ For security reasons, just hit me up on Discord or LinkedIn. I've had the same p
 ---
 
 ## 📊 GitHub Stats
-[![Profile details](https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Xander-Rudolph&theme=github_dark)](https://github.com/Xander-Rudolph)
+[![Profile details](./profile-summary-card-output/github_dark/0-profile-details.svg)](https://github.com/Xander-Rudolph)
 
-[![Stats](https://github-profile-summary-cards.vercel.app/api/cards/stats?username=Xander-Rudolph&theme=github_dark)](https://github.com/Xander-Rudolph)
-[![Top languages by commit](https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=Xander-Rudolph&theme=github_dark)](https://github.com/Xander-Rudolph)
+[![Stats](./profile-summary-card-output/github_dark/3-stats.svg)](https://github.com/Xander-Rudolph)
+[![Top languages by commit](./profile-summary-card-output/github_dark/2-most-commit-language.svg)](https://github.com/Xander-Rudolph)
 
 [![GitHub streak](https://streak-stats.demolab.com?user=Xander-Rudolph&theme=dark)](https://github.com/Xander-Rudolph)
 

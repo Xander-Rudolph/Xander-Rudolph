@@ -117,6 +117,7 @@ For security reasons, just hit me up on Discord or LinkedIn. I've had the same p
 
 ## 📚 Some TL;DR (but really, you should read it)
 - [Asking smart questions](http://www.catb.org/~esr/faqs/smart-questions.html)
+- [The true meaning of git](https://github.com/git/git/blob/e83c5163316f89bfbde7d9ab23ca2e25604af290/README#L13)
 
 ---
 

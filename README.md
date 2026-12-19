@@ -4,7 +4,7 @@
 [![Discord](https://img.shields.io/discord/1094322278579314719?logo=discord&style=flat-square&color=404EED)](https://discord.gg/D2z44uQ8QJ)
 [![Website](https://img.shields.io/badge/CV-alex.rudolphhome.com-141414?style=flat-square&logo=googlechrome&logoColor=white)](https://alex.rudolphhome.com)
 
-Welcome to my little corner of GitHub! 😎 My name is Alex, a passionate senior DevOps engineer who thrives on automation, optimization, and continuous improvement.
+Welcome to my little corner of GitHub! 😎 My name is Alex, a passionate DevOps engineer who thrives on automation, optimization, and continuous improvement.
 
 ---
 

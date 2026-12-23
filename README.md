@@ -90,11 +90,11 @@ Leave the ego at home and learn something. If you have a better solution, show m
 ---
 
 ## 🚀 Featured Projects
-- **[MediaKube Redux](https://github.com/Xander-Rudolph/Mediakube-redux)**: open-source Kubernetes cluster for media
-- **[Smarty Home](https://github.com/Xander-Rudolph/smarty-home)**: Helm umbrella chart for a self-hosted smart home on Kubernetes (Home Assistant, Frigate NVR, Mosquitto MQTT)
+- **[Helm Charts](https://github.com/Xander-Rudolph/helm)**: reusable Helm charts for Grafana, media servers (MediaKube), and practically any other app (SwissServe)
+- **[Trivy Scan](https://github.com/Xander-Rudolph/trivy-scan)**: GitHub Action that runs a Trivy vulnerability scan and adds a summary report to the workflow
+- **[Smarty Home](https://github.com/Parareal-Systems/smarty-home)**: Helm umbrella chart for a self-hosted smart home on Kubernetes (Home Assistant, Frigate NVR, Mosquitto MQTT)
 - **[CarData](https://openshopmanual.github.io/cardata/)**: open, crowd-sourced car repair manual, with a JSON API and an MCP server so AI assistants can query it
-- **[Game Asset Engine](https://alex.rudolphhome.com/game-asset-engine/)**: open-source MCP server for AI-assisted asset production
-- **[Mossworks Labs](https://github.com/Mossworks-Labs)**: open-source MCP servers and infrastructure for AI-assisted content production
+- **[Game Asset Engine](https://parareal.systems/game-asset-engine/)**: open-source MCP server for AI-assisted asset production
 - **[Athanor](https://play.athanor.games)**: browser strategy game of alchemical guilds, heroes, and the Great Work (Flutter web, CI/CD deployed)
 - **[Xanderu Helpers](https://www.powershellgallery.com/packages/xanderu.helpers/1.0.0)**: open-source PowerShell pipeline creator
 - **[Hanwha Vision](https://github.com/htaic)**: Apache-licensed enterprise repos for GitHub Actions and Helm
